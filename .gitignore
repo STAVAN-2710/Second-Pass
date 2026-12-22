@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Vendor clones (plain clones; convert to submodule if preferred)
+vendor/
+
+# Docs (kept local, not committed)
+docs/
+
+# Data
+data/
+
+# Model checkpoints
+checkpoints/
+outputs/
+
+# Experiment tracking
+wandb/
+runs/
+
+# Misc
+.DS_Store
+.codegraph
